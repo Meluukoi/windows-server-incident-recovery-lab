@@ -1,0 +1,18 @@
+# Private operational evidence and credentials
+*.dmp
+*.mdmp
+*.vdi
+*.vhd
+*.vhdx
+*.vmdk
+*.ova
+*.ovf
+*.evtx
+*.etl
+*.log
+*.pfx
+*.key
+.env
+WindowsImageBackup/
+raw/
+private/
